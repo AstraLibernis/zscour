@@ -9,7 +9,7 @@
             .hash = "zarbor-0.6.1-IulqYLoXEQDJ0ydHnATsGRKrkuNwgTCK8MBOsrdpDTZK",
         },
         .zstrata = .{
-            .url = "git+https://github.com/AstraLibernis/zstrata.git#975c36514ba0ce9b3fd091f979c644af18675db9",
+            .url = "git+https://github.com/AstraLibernis/zstrata.git#b2a9f104b6993c7cdabcfbf2ea08979b1851f6f3",
             .hash = "zstrata-0.1.0-1cYpdeUoBAC7EW8g8Qhnn8A6tIO0zVktPbd9dUHQZs94",
         },
     },
